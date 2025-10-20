@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Frontend road map">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="author" content="HIENLTH">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend development road map</title>
+    <style>
+        .ul{
+            list-style-type: none;
+            display:flex;
+            padding:5px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            margin: 10px;
+        }
+        a:hover {
+            color:  #00ff90;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F5F9FF;
+            color: #2C3E50;
+            overflow-x: hidden;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .box{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #2C3E50;
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+        .logo{
+            border-radius: 50%;
+            margin-right: 50px;
+        }
+        .thelon{
+            font-family: "Poppins", sans-serif;
+            background-color: #eaeaea;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            max-width: 900px;
+            padding-top: 110px;
+            
+        }
+
+        .the {
+            
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .the:hover {
+            transform: translateY(-6px);
+        }
+
+        .the img {
+            width: 300px;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .the h3 {
+            margin: 0;
+            padding: 15px 20px;
+            font-size: 18px;
+            background-color: #fff;
+            color: #333;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <div class="box">
+        <div><img src="avatar.jpg" width="50" class="logo"></div>
+        <ul class="ul"; class="menu li a">
+           <li><a href="http://127.0.0.1:3000/baitap1.6/1.6.html?serverWindowId=8d42d43f-38f4-4023-a697-534b795b812f">TRANG CHỦ</a></li>
+            <li ><a href="http://127.0.0.1:3000/baitap1.6/trangchu.html?serverWindowId=8d42d43f-38f4-4023-a697-534b795b812f">GIỚI THIỆU</a></li>
+            <li><a href="http://127.0.0.1:3000/baitap1.6/kehoachhoctap.html?serverWindowId=8d42d43f-38f4-4023-a697-534b795b812f">KẾ HOẠCH HỌC TẬP</a></li>
+            <li><a href="http://127.0.0.1:3000/baitap1.6/sothich.html?serverWindowId=8d42d43f-38f4-4023-a697-534b795b812f">SỞ THÍCH</a></li>
+            <li><a href="http://127.0.0.1:3000/baitap1.6/tranglienhe.html?serverWindowId=8d42d43f-38f4-4023-a697-534b795b812f">TRANG LIÊN HỆ</a></li>
+        </ul>
+    </div>
+    </header>
+
+
+<div class="thelon">
+    <div class="gallery">
+        <div class="the">
+            <img src="chup.jpg">
+            <h3>Chụp ảnh</h3>
+        </div>
+
+        <div class="the">
+            <img src="dulich.jpg">
+            <h3>Du lịch</h3>
+        </div>
+
+        <div class="the">
+            <img src="monan.jpg">
+            <h3>Thử những món mới</h3>
+        </div>
+
+        <div class="the">
+            <img src="trainghiem.jpg">
+            <h3>Thử những điều mới</h3>
+        </div>
+  </div>
+
+</div> 
+</body>
+</html>
